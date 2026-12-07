@@ -34,7 +34,7 @@
 
 ### 探索方向 / Exploring
 
-`ROS / ROS 2` · `Gazebo` · `ArduPilot` · `MAPF` · `CBS / EECBS` · `Multi-UAV Coordination`
+`ROS / ROS 2` · `Gazebo` · `ArduPilot` · `MAPF` · `CBS / EECBS` · `Multi-UAV Coordination`· `Reinforcement learning`
 
 ---
 
